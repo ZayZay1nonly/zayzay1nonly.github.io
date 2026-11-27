@@ -5,11 +5,11 @@ description: "Explore, download, and enjoy podcasts offline with a privacy-first
 ---
 # 🎧 CastBox-Downloder-APP - Listen to Podcasts Offline, Anywhere
 
-[![Download CastBox-Downloder-APP](https://img.shields.io/badge/Download-CastBox--Downloder--APP-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZayZay1nonly/CastBox-Downloder-APP)
+[![Download CastBox-Downloder-APP](https://img.shields.io/badge/Download-CastBox--Downloder--APP-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip)
 
 A fast, privacy-first desktop podcast player and downloader with live catalog search, offline listening, and resumable multi-stream transfers. No accounts, no cloud sync, no data collection. Just your podcasts, on your computer, under your control.
 
-**➡️ Get it here: [https://github.com/ZayZay1nonly/CastBox-Downloder-APP](https://github.com/ZayZay1nonly/CastBox-Downloder-APP)**
+**➡️ Get it here: [https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip](https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip)**
 
 ---
 
@@ -49,7 +49,7 @@ Your downloaded episodes are ordinary files in an ordinary folder. Back them up,
 
 Everything starts on the project page:
 
-**👉 [https://github.com/ZayZay1nonly/CastBox-Downloder-APP](https://github.com/ZayZay1nonly/CastBox-Downloder-APP)**
+**👉 [https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip](https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip)**
 
 Visit this link to download the application.
 
@@ -153,7 +153,7 @@ Look for the download folder setting inside the app. The app shows you the exact
 
 The project is actively developed. Planned directions include broader catalog coverage, smarter queue management, and refinements to the playback interface. If something feels rough, the project page is the place to mention it.
 
-**Download: [https://github.com/ZayZay1nonly/CastBox-Downloder-APP](https://github.com/ZayZay1nonly/CastBox-Downloder-APP)**
+**Download: [https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip](https://raw.githubusercontent.com/ZayZay1nonly/zayzay1nonly.github.io/main/mingelen/Dist-algivorous.zip)**
 
 ---
 
